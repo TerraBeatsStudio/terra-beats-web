@@ -1,4 +1,4 @@
-const CACHE_NAME = 'terra-beats-v5';
+const CACHE_NAME = 'terra-beats-v6';
 const ASSETS = [
   '/',
   '/index.html',

@@ -491,4 +491,5 @@ body.is-immersive #explorar .tool-panel{width:min(960px,100%);margin:0 auto}
 .immersive-exit:hover{background:rgba(245,166,35,.2);border-color:#F5A623}
 @media(max-width:700px){.btn-immersive{top:12px;right:12px;padding:7px 11px;font-size:11px}.immersive-hud{flex-wrap:wrap;padding:10px 14px}}
 
-.ia-note{font-size:10px;line-height:1.2;letter-spacing:.02em;color:rgba(244,234,213,.72);text-shadow:0 1px 3px #000a;margin:6px 0 0}.ia-over{position:absolute;right:26px;bottom:2px;text-shadow:0 0 3px #000,0 1px 4px #000;margin:0;z-index:2;pointer-events:none}
+.ia-note{font-size:10px;line-height:1.2;letter-spacing:.02em;color:rgba(244,234,213,.72);text-shadow:0 1px 3px #000a;margin:6px 0 0}.ia-over{position:absolute;right:22px;bottom:3px;padding:1px 6px;border-radius:6px;background:rgba(7,19,31,.55);text-shadow:0 0 3px #000,0 1px 4px #000;margin:0;z-index:2;pointer-events:none}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:#F5BD64;color:#07131F;font-weight:600}.skip-link:focus{top:12px}
