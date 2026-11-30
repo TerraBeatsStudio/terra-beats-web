@@ -8,7 +8,7 @@
   banner.className='terra-consent';
   banner.setAttribute('role','dialog');
   banner.setAttribute('aria-label','Preferencias de privacidad y cookies');
-  banner.innerHTML='<p>Usamos Google Analytics de forma agregada solo si aceptas, para conocer qué guías ayudan más. <a href="/transparencia.html#analitica">Más información</a></p><div class="terra-consent-actions"><button type="button" class="terra-consent-btn" data-consent="denied">Rechazar</button><button type="button" class="terra-consent-btn terra-consent-accept" data-consent="granted">Aceptar</button></div>';
+  banner.innerHTML='<p>Medimos visitas solo si aceptas. <a href="/transparencia.html#analitica">Más info</a></p><div class="terra-consent-actions"><button type="button" class="terra-consent-btn" data-consent="denied">Rechazar</button><button type="button" class="terra-consent-btn terra-consent-accept" data-consent="granted">Aceptar</button></div>';
   banner.hidden=true;
   document.body.append(banner);
 
