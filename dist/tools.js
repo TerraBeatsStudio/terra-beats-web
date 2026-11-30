@@ -88,3 +88,5 @@ document.addEventListener('keydown',function(e){if(e.code!=='Space'||e.metaKey||
     p.append(b);
   });
 })();
+
+;(function(){function go(){var t=document.querySelector(location.hash&&/^#(sound|focus|breath)-tab$/.test(location.hash)?location.hash:"#none");if(t&&t.click)t.click()}window.addEventListener("hashchange",go);window.addEventListener("load",go)})();
