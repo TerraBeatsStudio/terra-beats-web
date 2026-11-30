@@ -4,11 +4,11 @@ descripcion: Cómo usar el sonido de lluvia para dormir (con o sin truenos) y so
 categoria: Sonido y descanso
 entradilla: Un paisaje sonoro continuo suaviza los ruidos bruscos del entorno y ayuda a crear un ambiente estable para dormir, leer o concentrarse.
 fecha: 2026-11-22
-revisado: 2026-11-22
+revisado: 2026-11-30
 orden: 4
 imagen: lluvia-bosque.jpg
 imagen_alt: Cascada y agua fluyendo entre rocas y vegetación en un entorno natural
-pie_imagen: Paisaje natural del universo TERRA BEATS; sonido y calma sin anuncios.
+pie_imagen: Recreación visual con IA del universo TERRA BEATS; sonido y calma sin anuncios.
 tarjeta_titulo: Sonidos de lluvia y bosque
 tarjeta_texto: Lluvia sin truenos, bosque y agua para enmascarar ruidos y descansar.
 sigue_explorando:
@@ -22,6 +22,10 @@ sigue_explorando:
 - El **sonido de lluvia para dormir** funciona por enmascaramiento acústico: reduce el contraste entre el silencio y un ruido repentino.
 - Si buscas calma continua, elige **sonido de lluvia sin truenos** o un ambiente suave de bosque en nuestro [mezclador de sonidos](/#sound-tab).
 - En la portada puedes abrir también el modo pausa y [herramientas sin anuncios](/#explorar) para leer, estudiar o descansar.
+:::
+
+:::consejo ¿Vienes de un vídeo?
+Abre el [mezclador de sonidos](/#sound-tab), elige *Día de lluvia* y añade un poco de viento. Volumen bajo: la lluvia delante y el resto casi imperceptible.
 :::
 
 ## Por qué el sonido de lluvia ayuda a dormir y concentrarse
@@ -48,10 +52,23 @@ En la página principal de [TERRA BEATS](/#explorar), entra en la pestaña **Esc
 
 Para descubrir los sonidos reales de la fauna ibérica que habitan estos ecosistemas, explora la colección de [Guardianes de Iberia](guardianes-de-iberia.html) o consulta nuestra página de [transparencia editorial](/transparencia.html).
 
+## Mezcla de lluvia en 3 capas
+
+Una mezcla estable se construye por capas, sin picos de volumen. En el mezclador tienes tres:
+
+1. **Base, lluvia:** suave y la más presente. Tapa el ruido de fondo.
+2. **Medio, viento:** entre los árboles. Da espacio.
+3. **Detalle, fondo profundo:** una textura grave casi imperceptible que da profundidad.
+
+Si una capa llama la atención, bájala. Prueba la mezcla con el volumen que usarías para dormir.
+
 ## Preguntas frecuentes
 
 ### ¿Es mejor el sonido de lluvia sin truenos para dormir?
-Sí. Para el descanso nocturno conviene un **sonido de lluvia sin truenos** ni sobresaltos de volumen, ya que mantiene una textura constante que evita microdespertares.
+Sí. Para el descanso nocturno conviene un **sonido de lluvia sin truenos** ni sobresaltos de volumen, ya que mantiene una textura constante.
+
+### ¿Cómo hago una mezcla de lluvia para dormir?
+Empieza por una lluvia suave sin truenos, añade viento entre árboles muy bajo y, si quieres, un poco de fondo profundo. Mantén todo constante y a volumen bajo.
 
 ### ¿A qué volumen conviene poner los sonidos de la naturaleza?
 A un volumen suave, por debajo de una conversación normal. El objetivo es crear un fondo estable que suavice los ruidos externos sin saturar el oído.
