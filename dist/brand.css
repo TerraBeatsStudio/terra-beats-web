@@ -210,7 +210,7 @@ select:focus-visible,input:focus-visible{outline:2px solid var(--studio-cyan-2);
 .visual-options button{background:#0e293b;color:#b8eaff;border:1px solid #40667d;border-radius:3px;padding:7px 12px;font-size:10px}
 .visual-options [aria-pressed=true]{background:#a7e4f4;color:var(--studio-bg);border-color:#a7e4f4}
 .visual-options button:focus-visible{outline:2px solid var(--studio-gold);outline-offset:2px}
-.hero{position:relative;color:#fff;align-items:center;height:auto;max-height:none;overflow:hidden;background:var(--studio-bg) url("assets/forest.jpg") center 54%/cover;min-height:720px;padding-top:64px;padding-bottom:76px;gap:72px}
+.hero{position:relative;color:#fff;align-items:center;height:auto;max-height:none;overflow:hidden;background:var(--studio-bg) url("assets/forest.webp") center 54%/cover;min-height:720px;padding-top:64px;padding-bottom:76px;gap:72px}
 .hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,15,22,.90) 0%,rgba(5,20,25,.76) 43%,rgba(6,24,26,.24) 100%),linear-gradient(0deg,rgba(7,19,31,.82),transparent 28%)}
 .hero-copy{position:relative;max-width:720px;z-index:1;padding:15px 0}
 .hero-logo{display:block;aspect-ratio:1600/500;height:auto;filter:drop-shadow(0 4px 18px #0008)}
