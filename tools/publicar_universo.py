@@ -352,7 +352,7 @@ def cabecera_comun(titulo, descripcion, canonica, imagen_url, imagen_alt, tipo_o
         f'<meta name="twitter:image" content="{imagen_url}">'
         f'<meta name="twitter:image:alt" content="{esc(imagen_alt)}">'
         f"{ld}"
-        '<link rel="stylesheet" href="editorial.css?v=20261122-2"></head><body>'
+        '<link rel="stylesheet" href="editorial.css?v=20261201-1"></head><body>'
         '<header class="top"><a href="/" aria-label="Volver al inicio de TERRA BEATS">'
         f'<img src="{CONFIG["logo"]}" alt="TERRA BEATS Studio"></a>'
         '<nav aria-label="Navegación"><a href="/">Inicio</a><a href="/universo/">Universo TERRA</a></nav></header>'
@@ -452,6 +452,12 @@ def pagina_articulo(art, articulos):
             'title="TERRA BEATS en YouTube" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" '
             'allowfullscreen></iframe></div></section>'
+        )
+    else:
+        yt_html = (
+            '<p class="yt-follow">Un rato de naturaleza cada día: '
+            '<a href="https://www.youtube.com/channel/UCzatnJKJq3KuVGhTSa4xmCQ?sub_confirmation=1&amp;utm_source=web&amp;utm_medium=guia&amp;utm_campaign=seguir" '
+            'target="_blank" rel="noopener noreferrer">síguenos en YouTube ↗</a></p>'
         )
 
     enlaces = art["sigue_explorando"] or [("Todas las guías", "/universo/")]
