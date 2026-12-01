@@ -496,3 +496,4 @@ body.is-immersive #explorar .tool-panel{width:min(960px,100%);margin:0 auto}
 .start-here{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 0;font-size:14px;color:#cfe3ea}.start-here span{opacity:.8;margin-right:4px}.start-here a{padding:7px 14px;border:1px solid #4A6A7C;border-radius:999px;color:#F4EAD5;text-decoration:none}.start-here a:hover,.start-here a:focus-visible{border-color:#F5BD64;color:#F5BD64}
 :root{--sage:#8FBF9F;--cream:#F4EAD5}.hero h1 em,h1 em{color:var(--sage)}.hero-copy p{color:var(--cream)}
 @media(max-width:700px){.footer-navigation a,.textlink{display:inline-block;padding:7px 0;min-height:32px}}
+.yt-strip{text-align:center;margin:0;padding:28px 16px;font-size:15px;color:#cfe3ea;border-top:1px solid rgba(74,106,124,.5)}.yt-strip a{color:#F5BD64;text-decoration:none;border-bottom:1px solid rgba(245,189,100,.4)}
