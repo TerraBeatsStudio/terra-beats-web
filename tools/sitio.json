@@ -1,10 +1,10 @@
 {
   "url_base": "https://terrabeatsstudio.com",
-  "nombre_sitio": "TERRA BEATS",
+  "nombre_sitio": "TERRA BEATS Studio",
   "nombre_seccion": "Universo TERRA",
   "idioma": "es",
   "locale_og": "es_ES",
-  "logo": "/assets/brand/terra_beats_oscuro_sin_lema.svg",
+  "logo": "/assets/brand/terra_beats_youtube_claro.png",
   "ga4_id": "G-6LKQTT1BGC",
   "cloudflare_analytics_token": "",
   "perfiles": [
@@ -12,15 +12,26 @@
     "https://www.instagram.com/terrabeats.studio/"
   ],
   "indice": {
-    "titulo_seo": "Lo natural, con pruebas | Universo TERRA",
-    "descripcion": "Fichas sobre plantas y vida natural: tradición, compuestos, evidencia científica y uso seguro en casa.",
-    "etiqueta": "De dónde viene · Bajo la lupa · En tu cocina",
+    "titulo_seo": "Naturaleza y calma | Universo TERRA",
+    "descripcion": "Explora guías de plantas, huerto urbano y meditación para principiantes.",
+    "etiqueta": "Naturaleza · conocimiento · calma",
     "titulo": "Universo TERRA",
-    "entradilla": "Fichas claras sobre plantas y vida natural: qué se decía, qué compuestos tienen, qué sabe hoy la ciencia y cómo usarlas en casa con precauciones visibles.",
+    "entradilla": "Un lugar para descubrir las plantas, cultivar un pequeño rincón verde y encontrar tiempo para una pausa. Historias, guías y experiencias para explorar a tu ritmo.",
     "aviso": "Una biblioteca en crecimiento, con fuentes para seguir aprendiendo.",
     "aviso_final": "Las imágenes de paisaje son recreaciones visuales con IA del proyecto y no identifican las plantas descritas.",
     "imagen": "romero-ia.jpg",
     "imagen_alt": "Recreación de una planta de romero en maceta bajo el sol mediterráneo"
   },
-  "paginas_fijas": ["/", "/faq.html", "/polinizadores.html", "/transparencia.html"]
+  "paginas_fijas": [
+    "/",
+    "/plantas/",
+    "/plantas/romero/",
+    "/videos/",
+    "/gratis/",
+    "/sobre/",
+    "/tienda/",
+    "/faq.html",
+    "/polinizadores.html",
+    "/transparencia.html"
+  ]
 }

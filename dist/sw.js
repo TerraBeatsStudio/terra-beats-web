@@ -1,12 +1,8 @@
-const CACHE_NAME = 'terra-beats-v11';
+const CACHE_NAME = 'terra-beats-v12';
 const ASSETS = [
   '/',
-  '/index.html',
-  '/brand.css',
-  '/brand.js',
-  '/motion.js',
-  '/tools.js',
-  '/terra-embed.js',
+  '/web.css',
+  '/web.js',
   '/manifest.webmanifest'
 ];
 
