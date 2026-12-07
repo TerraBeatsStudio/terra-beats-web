@@ -1,0 +1,15 @@
+# TERRA BEATS Studio
+
+> Vive más natural, hecho con tus manos. Guías prácticas, recetas artesanales con ingredientes reales y hábitos sencillos para el día a día en ciudad, sin tóxicos ni complicaciones.
+
+## Pilares principales
+- **Vida más natural:** Plantas de interior resistentes, cuidado del aloe vera y huerto urbano en piso o terraza.
+- **Hecho con tus manos:** Jabón artesanal con 3 ingredientes, mermeladas caseras sin azúcar y conservas sin conservantes.
+- **Calma:** Paisajes sonoros y pausas conscientes en la naturaleza.
+
+## Páginas clave
+- [Inicio](https://terrabeatsstudio.com/): Presentación de TERRA BEATS Studio, guías gratuitas y lista de espera.
+- [Universo TERRA](https://terrabeatsstudio.com/universo/): Guías prácticas de plantas, huerto urbano, descanso y naturaleza.
+- [Polinizadores](https://terrabeatsstudio.com/polinizadores.html): Tipos de abejas, avispas e insectos polinizadores.
+- [Preguntas frecuentes](https://terrabeatsstudio.com/faq.html): Dudas sobre el proyecto, fórmulas y transparencia.
+- [Transparencia IA](https://terrabeatsstudio.com/transparencia.html): Uso de inteligencia artificial y verificación humana.

@@ -26,7 +26,7 @@ sigue_explorando:
 
 ## 1. Horas de sol según el tipo de cultivo
 
-Antes de comprar semillas o plantones, observa durante varios días cuántas horas de luz solar directa recibe tu balcón, terraza o alféizar. Como recogen las guías técnicas del **MITECO** y los manuales de divulgación hortícola del **CSIC / Real Jardín Botánico**, la radiación solar determina qué puedes cultivar con éxito:
+Antes de comprar semillas o plantones, observa durante varios días cuántas horas de luz solar directa recibe tu balcón, terraza o alféizar. Como recogen las guías técnicas del **MITECO** y los manuales de divulgación hortícola del **CSIC / Real Jardín Botánico**, la radiación solar determina qué puedes plantar en un huerto urbano con éxito:
 
 - **Cultivos de hoja y raíz corta (3 a 4 horas de sol directo):** lechugas, rúcula, espinacas, acelgas o rabanitos se adaptan bien a balcones con semisombra o sol de mañana.
 - **Cultivos de fruto y aromáticas mediterráneas (6 a 8 horas de sol directo):** tomates cherry, pimientos, berenjenas o [romero en maceta](romero.html) necesitan sol abundante para florecer, fructificar y concentrar aromas.

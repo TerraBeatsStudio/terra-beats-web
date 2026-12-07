@@ -1,6 +1,6 @@
 ---
 titulo: Cómo cuidar el romero en maceta
-descripcion: Una guía inicial para conocer el romero en maceta y observar sus necesidades.
+descripcion: Guía práctica de cuidados del romero en maceta: horas de sol, riego sin encharcar, drenaje y tamaño de recipiente.
 categoria: Plantas aromáticas
 entradilla: Una planta aromática puede convertir un rincón cotidiano en una invitación a observar la naturaleza.
 fecha: 2026-11-19
